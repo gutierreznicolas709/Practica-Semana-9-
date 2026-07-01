@@ -14,6 +14,6 @@ Practicar ramas, stash, merge fast-forward, merge no-fast-forward y resolución 
 - No-fast-forward:
 - Conflicto:
 
-## Nota temporal
+## Mensaje de cierre
 
-Esta nota todavía no está lista para commit.
+Desde tecnología, la Semana 9 demuestra que levantar, proteger, diagnosticar y documentar fortalece el proyecto.
